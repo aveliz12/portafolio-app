@@ -1,0 +1,119 @@
+.playground {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--raised);
+  overflow: hidden;
+}
+
+.panel {
+  padding: 1.25rem 1.25rem 1.5rem;
+  min-width: 0;
+}
+
+.response {
+  border-left: 1px solid var(--line);
+  background: var(--sunken);
+  min-height: 24rem;
+}
+
+.response .code {
+  font-size: 0.8125rem;
+}
+
+.hint {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0.7rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.code {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  white-space: pre;
+  overflow-x: auto;
+  color: var(--text);
+}
+
+.kw { color: var(--sky); }
+.type { color: var(--text); font-weight: 600; }
+.punct { color: var(--muted); }
+.key { color: var(--sky); }
+.str { color: var(--maiz); }
+
+.fieldLine { display: inline; }
+
+.field {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  padding: 0 0.4em 0 0.25em;
+  margin-left: -0.25em;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, var(--muted) 60%, transparent);
+}
+
+.field[aria-pressed="true"] {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.field:hover {
+  background: color-mix(in srgb, var(--sky) 12%, transparent);
+}
+
+.field:focus-visible {
+  outline: 2px solid var(--maiz);
+  outline-offset: 1px;
+}
+
+.check {
+  width: 0.8em;
+  height: 0.8em;
+  border: 1.5px solid var(--muted);
+  border-radius: 2px;
+  flex: none;
+}
+
+.field[aria-pressed="true"] .check {
+  border-color: var(--maiz);
+  background:
+    linear-gradient(var(--maiz), var(--maiz)) center / 50% 50% no-repeat;
+}
+
+.entry {
+  animation: aparecer 260ms ease-out;
+}
+
+@keyframes aparecer {
+  from { background: color-mix(in srgb, var(--maiz) 18%, transparent); }
+  to { background: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entry { animation: none; }
+}
+
+@media (max-width: 760px) {
+  .playground { grid-template-columns: 1fr; }
+  .response { border-left: 0; border-top: 1px solid var(--line); min-height: 0; }
+  .code { font-size: 0.8125rem; }
+}
+
+.code {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
