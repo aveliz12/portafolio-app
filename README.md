@@ -21,4 +21,4 @@ Todos los textos, proyectos y la experiencia están en [`app/data.ts`](app/data.
 
 ## Publicar
 
-El sitio se publica en [Vercel](https://vercel.com): importa este repo y cada push a `main` se publica solo.
+Cada push a `main` publica el sitio en GitHub Pages con [este workflow](.github/workflows/deploy.yml): https://aveliz12.github.io/portafolio-app/

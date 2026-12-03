@@ -13,10 +13,9 @@ const mono = IBM_Plex_Mono({
   weight: ["400", "600"],
 });
 
-// En Vercel se usa el dominio de producción para las imágenes al compartir el enlace.
-const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+// Dirección pública del sitio, usada para la imagen que aparece al compartir el enlace.
+const siteUrl = "https://aveliz12.github.io";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
     title: "Alexander Véliz · Desarrollador Full Stack",
     description:
       "Apps web y móviles completas: la interfaz, la API y la base de datos.",
-    images: ["/img/alexander.jpg"],
+    images: [`${basePath}/img/alexander.jpg`],
     locale: "es_EC",
     type: "website",
   },

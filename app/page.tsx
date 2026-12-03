@@ -2,6 +2,7 @@ import Image from "next/image";
 import QueryHero from "./QueryHero";
 import { perfil, appsClientes, experiencia, repos } from "./data";
 import styles from "./page.module.css";
+import retrato from "@/public/img/alexander.jpg";
 
 export default function Home() {
   return (
@@ -30,7 +31,7 @@ export default function Home() {
         <section id="inicio" className={styles.hero}>
           <div className={styles.heroText}>
             <Image
-              src="/img/alexander.jpg"
+              src={retrato}
               alt="Retrato de Alexander Véliz"
               width={96}
               height={96}
@@ -65,8 +66,6 @@ export default function Home() {
                   <Image
                     src={app.imagen}
                     alt={app.alt}
-                    width={app.ancho}
-                    height={app.alto}
                     sizes="(max-width: 1160px) 100vw, 1120px"
                   />
                 </figure>

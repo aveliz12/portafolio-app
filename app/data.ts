@@ -1,5 +1,9 @@
 // Todo el contenido del portafolio vive aquí: edita este archivo para actualizarlo.
 
+import type { StaticImageData } from "next/image";
+import ibarraMovil from "@/public/img/ibarra-movil.jpg";
+import cotaCity from "@/public/img/cota-city.jpg";
+
 export const perfil = {
   nombre: "Alexander Véliz",
   rol: "Desarrollador Full Stack",
@@ -24,9 +28,7 @@ export type AppCliente = {
   periodo: string;
   stack: string[];
   descripcion: string;
-  imagen: string;
-  ancho: number;
-  alto: number;
+  imagen: StaticImageData;
   alt: string;
 };
 
@@ -39,9 +41,7 @@ export const appsClientes: AppCliente[] = [
     stack: ["Flutter", "SCRUM"],
     descripcion:
       "La app del municipio para hacer trámites en línea, pagar impuestos y seguir el estado de cada solicitud, además de consultar eventos culturales y turísticos de la ciudad. Trabajé en el frontend móvil dentro de un equipo SCRUM.",
-    imagen: "/img/ibarra-movil.jpg",
-    ancho: 2000,
-    alto: 883,
+    imagen: ibarraMovil,
     alt: "Cinco pantallas de Ibarra Móvil: inicio, módulo de trámites, categorías, nuevo trámite y estados del trámite",
   },
   {
@@ -52,9 +52,7 @@ export const appsClientes: AppCliente[] = [
     stack: ["Flutter", "Node.js", "GraphQL", "MongoDB"],
     descripcion:
       "Los profesores inscriben a los jugadores por categoría y edad, y publican horarios, eventos y logros de la escuela. Las familias consultan todo desde el teléfono y contactan a la escuela por sus redes. Hice la app y su API.",
-    imagen: "/img/cota-city.jpg",
-    ancho: 2000,
-    alto: 980,
+    imagen: cotaCity,
     alt: "Cuatro pantallas de Cota City FC: portada, inicio de sesión, inicio con eventos y logros, y lista de eventos",
   },
 ];
