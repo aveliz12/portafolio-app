@@ -1,0 +1,388 @@
+/* ---------- Encabezado ---------- */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: color-mix(in srgb, var(--ink) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.headerInner {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 0.9rem var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: clamp(0.9rem, 3vw, 2rem);
+  margin: 0;
+  padding: 0;
+  font-size: 0.9375rem;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+/* ---------- Portada ---------- */
+
+.hero {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: clamp(3rem, 9vw, 6.5rem) var(--gutter) clamp(3rem, 8vw, 5.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.avatar {
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  margin-bottom: 1.75rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.75rem, 6.5vw, 4.75rem);
+  line-height: 0.98;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.lede {
+  margin: 1.5rem 0 0;
+  max-width: 34ch;
+  font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.primary,
+.secondary {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9875rem;
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--maiz);
+  color: var(--ink);
+}
+
+.primary:hover {
+  background: color-mix(in srgb, var(--maiz) 85%, white);
+}
+
+.secondary {
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+.secondary:hover {
+  border-color: var(--muted);
+}
+
+/* ---------- Secciones ---------- */
+
+.section {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: clamp(3.5rem, 8vw, 6rem) var(--gutter) 0;
+}
+
+.h2 {
+  margin: 0 0 2.25rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.375rem);
+  line-height: 1.1;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.sectionLede {
+  margin: -1.25rem 0 2.25rem;
+  max-width: var(--measure);
+  color: var(--muted);
+}
+
+.h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.prose {
+  margin: 0;
+  max-width: var(--measure);
+}
+
+.meta {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.tags li {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+/* Apps para clientes */
+
+.cases {
+  display: grid;
+  gap: clamp(3rem, 7vw, 5rem);
+}
+
+.case {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.shot {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.caseBody {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 2rem;
+}
+
+/* Experiencia: una línea de tiempo real, de lo más reciente a lo más antiguo */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid var(--line);
+}
+
+.stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 0 0 2.5rem 2rem;
+}
+
+.stage::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 0.5rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 2px solid var(--muted);
+}
+
+.stage:first-child::before {
+  background: var(--maiz);
+  border-color: var(--maiz);
+}
+
+.period {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.place {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--sky);
+}
+
+.stage .prose {
+  margin-top: 0.6rem;
+}
+
+.education {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+/* Código abierto */
+
+.repos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+
+.repo {
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.repo .prose {
+  margin-top: 0.6rem;
+  color: var(--muted);
+}
+
+.links {
+  margin: auto 0 0;
+  padding-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.links a,
+.social a {
+  color: var(--sky);
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+
+.links a:hover,
+.social a:hover {
+  color: var(--text);
+}
+
+/* Contacto */
+
+.contact {
+  padding-bottom: clamp(3rem, 8vw, 5rem);
+}
+
+.email {
+  display: inline-block;
+  font-size: clamp(1.375rem, 4.2vw, 2.75rem);
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--maiz);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  border-bottom: 2px solid color-mix(in srgb, var(--maiz) 35%, transparent);
+}
+
+.email:hover {
+  border-bottom-color: var(--maiz);
+}
+
+.social {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  font-weight: 600;
+}
+
+.footer {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: 1.5rem var(--gutter) 2.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* ---------- Pantallas pequeñas ---------- */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .repos {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  /* En el teléfono el nombre ya está en la portada: el encabezado deja solo la navegación. */
+  .brand {
+    display: none;
+  }
+
+  .headerInner {
+    justify-content: center;
+  }
+
+  .nav {
+    font-size: 0.9375rem;
+  }
+
+  .caseBody,
+  .stage {
+    grid-template-columns: 1fr;
+  }
+
+  .caseBody {
+    gap: 1rem;
+  }
+
+  .stage {
+    gap: 0.25rem;
+    padding-left: 1.5rem;
+  }
+}
