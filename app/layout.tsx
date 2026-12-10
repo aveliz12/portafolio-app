@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Alexander Véliz · Desarrollador Full Stack",
   description:
-    "Ingeniero en Software en Ibarra, Ecuador. Construyo apps web y móviles completas con Angular, React, Flutter, Django y GraphQL.",
+    "Ingeniero en Software en Ibarra, Ecuador. Construyo aplicaciones web completas con Angular, React, Django y GraphQL.",
   openGraph: {
     title: "Alexander Véliz · Desarrollador Full Stack",
     description:
-      "Apps web y móviles completas: la interfaz, la API y la base de datos.",
+      "Aplicaciones web completas: la interfaz, la API y la base de datos.",
     images: [`${basePath}/img/alexander.jpg`],
     locale: "es_EC",
     type: "website",

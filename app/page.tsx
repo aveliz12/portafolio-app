@@ -40,8 +40,8 @@ export default function Home() {
             />
             <h1 className={styles.title}>{perfil.nombre}</h1>
             <p className={styles.lede}>
-              Ingeniero en Software en {perfil.base}. Construyo apps web y
-              móviles completas: la interfaz, la API y la base de datos.
+              Ingeniero en Software en {perfil.base}. Construyo aplicaciones
+              web completas: la interfaz, la API y la base de datos.
             </p>
             <div className={styles.actions}>
               <a className={styles.primary} href="#proyectos">
@@ -58,7 +58,7 @@ export default function Home() {
         </section>
 
         <section id="proyectos" className={styles.section} aria-labelledby="proyectos-h">
-          <h2 id="proyectos-h" className={styles.h2}>Apps para clientes</h2>
+          <h2 id="proyectos-h" className={styles.h2}>Proyectos en los que participé</h2>
           <div className={styles.cases}>
             {appsClientes.map((app) => (
               <article key={app.nombre} className={styles.case}>

@@ -17,7 +17,6 @@ export const perfil = {
 
 export const stack = {
   web: ["Angular", "React", "Next.js"],
-  movil: ["Flutter"],
   backend: ["Django", "Node.js", "GraphQL"],
 };
 
@@ -36,22 +35,22 @@ export const appsClientes: AppCliente[] = [
   {
     nombre: "Ibarra Móvil",
     cliente: "Municipio de Ibarra",
-    rol: "Desarrollador front end",
+    rol: "Participación en el front end",
     periodo: "2022 – 2023",
-    stack: ["Flutter", "SCRUM"],
+    stack: ["SCRUM"],
     descripcion:
-      "La app del municipio para hacer trámites en línea, pagar impuestos y seguir el estado de cada solicitud, además de consultar eventos culturales y turísticos de la ciudad. Trabajé en el frontend móvil dentro de un equipo SCRUM.",
+      "La app del municipio para hacer trámites en línea, pagar impuestos y seguir el estado de cada solicitud, además de consultar eventos culturales y turísticos de la ciudad. Participé en el front end dentro de un equipo SCRUM.",
     imagen: ibarraMovil,
     alt: "Cinco pantallas de Ibarra Móvil: inicio, módulo de trámites, categorías, nuevo trámite y estados del trámite",
   },
   {
     nombre: "Cota City FC",
     cliente: "Escuela de fútbol Cota City FC",
-    rol: "App móvil y backend",
+    rol: "Participación en la app y su API",
     periodo: "2023 – 2024",
-    stack: ["Flutter", "Node.js", "GraphQL", "MongoDB"],
+    stack: ["Node.js", "GraphQL", "MongoDB"],
     descripcion:
-      "Los profesores inscriben a los jugadores por categoría y edad, y publican horarios, eventos y logros de la escuela. Las familias consultan todo desde el teléfono y contactan a la escuela por sus redes. Hice la app y su API.",
+      "Los profesores inscriben a los jugadores por categoría y edad, y publican horarios, eventos y logros de la escuela. Las familias consultan todo desde el teléfono y contactan a la escuela por sus redes. Participé en la app y en su API.",
     imagen: cotaCity,
     alt: "Cuatro pantallas de Cota City FC: portada, inicio de sesión, inicio con eventos y logros, y lista de eventos",
   },
@@ -77,17 +76,17 @@ export const experiencia: Etapa[] = [
   },
   {
     periodo: "2023 – 2024",
-    puesto: "App móvil y backend",
+    puesto: "Participación en app y API",
     lugar: "Cota City FC",
-    detalle: "Construí la app de la escuela de fútbol y su API GraphQL.",
-    stack: ["Flutter", "Node.js", "GraphQL"],
+    detalle: "Participé en la app de la escuela de fútbol y en su API GraphQL.",
+    stack: ["Node.js", "GraphQL"],
   },
   {
     periodo: "2022 – 2023",
     puesto: "Desarrollador front end",
     lugar: "Municipio de Ibarra",
-    detalle: "Frontend móvil de Ibarra Móvil, la app de trámites municipales.",
-    stack: ["Flutter", "SCRUM"],
+    detalle: "Participé en el front end de Ibarra Móvil, la app de trámites municipales.",
+    stack: ["SCRUM"],
   },
   {
     periodo: "2022 – 2023",
